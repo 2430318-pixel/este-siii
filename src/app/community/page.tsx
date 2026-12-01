@@ -2,6 +2,7 @@
 "use client";
 
 import { SidebarProvider, SidebarInset, SidebarTrigger } from "@/components/ui/sidebar";
+import ComentariosTecnicos from "@/components/dashboard/comentarios-tecnicos";
 import { SidebarNav } from "@/components/layout/sidebar-nav";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -149,6 +150,7 @@ export default function CommunityPage() {
                 </Card>
               ))}
             </div>
+            <ComentariosTecnicos />
           </div>
         </main>
 
